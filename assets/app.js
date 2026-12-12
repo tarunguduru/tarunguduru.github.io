@@ -24,6 +24,13 @@
     how: "How do we know?", cellSel: "Tap an empty cell first.",
     steps: "All the steps (to find your place)", stepsHelp: "Find the first step whose cell is still empty in your book. That is your next move! Steps for cells you've filled here are crossed out.",
     note: "Crossing-out step",
+    helpTitle: "How does this page work?",
+    help: `<ol><li><b>Copy your numbers:</b> tap an empty cell, then tap a number. ⌫ rubs one out.</li>
+<li><b>Give me a hint</b> shows where to look. Press <b>More help, please</b> for the trick, then again for the answer. <b>Write it in for me</b> puts it in.</li>
+<li><b>Check my numbers</b> shows wrong numbers in red.</li>
+<li><b>Show this cell's answer:</b> tap a cell first.</li>
+<li><b>All the steps</b> (at the bottom) lists every move. Tap one to see its hints.</li>
+<li>Your numbers are saved on this device. <b>Start again</b> wipes them.</li></ol>`,
   } : {
     intro: "Optional: enter the digits you've already placed (tap a cell, then a digit) so the hint matches exactly where you are. Then press <b>Hint</b>.",
     hint: "Hint", more: "More", check: "Check my grid", clear: "Clear", reveal: "Reveal cell", put: "Place it",
@@ -36,6 +43,13 @@
     how: "Why this digit", cellSel: "Select an empty cell first.",
     steps: "Full solving path", stepsHelp: "Find the first step whose cell is still empty in your grid — that is a valid next move. Steps for cells filled here are struck through.",
     note: "Elimination",
+    helpTitle: "How to use this page",
+    help: `<ol><li><b>Enter your placed digits</b> (tap a cell, then a digit; on a keyboard, digits, arrows and Backspace). Pencil marks aren't needed.</li>
+<li><b>Hint</b> gives the next logical move: where to look → technique (with the book page) → the move and its reasoning. <b>Place it</b> enters the digit.</li>
+<li><b>Check my grid</b> marks wrong entries in red; Hint runs the same check first.</li>
+<li><b>Reveal cell</b> shows the selected cell's digit and why.</li>
+<li><b>Full solving path</b> (below) lists every move; completed ones are struck through, and tapping one opens its hints.</li>
+<li>Entries are saved in this browser only. <b>Clear</b> resets them.</li></ol>`,
   };
 
   let grid = load() || givens.slice();
@@ -210,6 +224,7 @@
   $("#b-check").textContent = T.check; $("#b-check").onclick = onCheck;
   $("#b-reveal").textContent = T.reveal; $("#b-reveal").onclick = onReveal;
   $("#b-clear").textContent = T.clear; $("#b-clear").onclick = onClear;
+  $("#help-title").textContent = T.helpTitle; $("#help-body").innerHTML = T.help;
   $("#steps-title").textContent = T.steps; $("#steps-help").textContent = T.stepsHelp;
   renderPad(); renderGrid(); say(T.intro);
 })();
