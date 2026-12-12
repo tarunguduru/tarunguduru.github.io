@@ -1,23 +1,43 @@
 <!DOCTYPE html><html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Sudoku hints</title><link rel="stylesheet" href="assets/app.css"></head>
-<body><main><header><svg class="owl" width="54" height="59" viewBox="-2 0 104 112"><g>
-<polygon points="16,30 26,6 38,24" fill="#7a4e2d"/><polygon points="84,30 74,6 62,24" fill="#7a4e2d"/>
-<ellipse cx="50" cy="62" rx="37" ry="43" fill="#8b5e3c"/>
-<ellipse cx="17" cy="70" rx="10" ry="24" fill="#6f4628" transform="rotate(12 17 70)"/>
-<ellipse cx="83" cy="70" rx="10" ry="24" fill="#6f4628" transform="rotate(-12 83 70)"/>
-<ellipse cx="50" cy="78" rx="23" ry="27" fill="#f6dfb8"/>
-<path d="M38 72 q4 4 8 0 M46 82 q4 4 8 0 M54 72 q4 4 8 0 M42 92 q4 4 8 0 M50 92 q4 4 8 0" stroke="#d9b98a" stroke-width="2" fill="none"/>
-<circle cx="35" cy="44" r="15" fill="#fff" stroke="#2b2b2b" stroke-width="2.5"/>
-<circle cx="65" cy="44" r="15" fill="#fff" stroke="#2b2b2b" stroke-width="2.5"/>
-<line x1="49" y1="44" x2="51" y2="44" stroke="#2b2b2b" stroke-width="2.5"/>
-<circle cx="37" cy="46" r="6.5" fill="#2b2b2b"/><circle cx="63" cy="46" r="6.5" fill="#2b2b2b"/>
-<circle cx="39" cy="43.5" r="2" fill="#fff"/><circle cx="65" cy="43.5" r="2" fill="#fff"/>
-<polygon points="45,55 55,55 50,64" fill="#f4a300"/>
-<ellipse cx="40" cy="105" rx="7" ry="3.5" fill="#f4a300"/><ellipse cx="60" cy="105" rx="7" ry="3.5" fill="#f4a300"/>
+<body><main><header><svg class="mascot" width="54" height="59" viewBox="-2 0 104 112"><defs>
+<radialGradient id="pbcd" cx="35%" cy="28%" r="80%"><stop offset="0" stop-color="#5d5d69"/><stop offset="1" stop-color="#16161b"/></radialGradient>
+<radialGradient id="pbcw" cx="38%" cy="30%" r="78%"><stop offset="0" stop-color="#ffffff"/><stop offset=".5" stop-color="#ffffff"/><stop offset="1" stop-color="#e2ddd4"/></radialGradient>
+<radialGradient id="pbcb" cx="35%" cy="30%" r="80%"><stop offset="0" stop-color="#f06363"/><stop offset="1" stop-color="#b0262a"/></radialGradient>
+</defs><g>
+<ellipse cx="50" cy="106" rx="31" ry="3.6" fill="#ece6da"/>
+<ellipse cx="36" cy="100.5" rx="9.5" ry="6.2" fill="url(#pbcd)"/><ellipse cx="64" cy="100.5" rx="9.5" ry="6.2" fill="url(#pbcd)"/>
+<ellipse cx="50" cy="84" rx="28.5" ry="21.5" fill="url(#pbcw)" stroke="#a8a196" stroke-width="1.3"/>
+<ellipse cx="50" cy="89" rx="16" ry="12.5" fill="#ffffff"/>
+<ellipse cx="23.5" cy="84" rx="8" ry="15" fill="url(#pbcd)" transform="rotate(18 23.5 84)"/>
+<ellipse cx="76.5" cy="84" rx="8" ry="15" fill="url(#pbcd)" transform="rotate(-18 76.5 84)"/>
+<circle cx="20" cy="18.5" r="11.5" fill="url(#pbcd)"/><circle cx="80" cy="18.5" r="11.5" fill="url(#pbcd)"/>
+<circle cx="21.5" cy="20" r="5.5" fill="#4a4a55"/><circle cx="78.5" cy="20" r="5.5" fill="#4a4a55"/>
+<ellipse cx="50" cy="45" rx="37" ry="32" fill="url(#pbcw)" stroke="#a8a196" stroke-width="1.3"/>
+<ellipse cx="34.5" cy="47.5" rx="10" ry="12.8" fill="url(#pbcd)" transform="rotate(28 34.5 47.5)"/>
+<ellipse cx="65.5" cy="47.5" rx="10" ry="12.8" fill="url(#pbcd)" transform="rotate(-28 65.5 47.5)"/>
+<circle cx="36" cy="46.5" r="5.8" fill="#fff"/><circle cx="64" cy="46.5" r="5.8" fill="#fff"/>
+<circle cx="36.8" cy="47.2" r="3.7" fill="#1b1b22"/><circle cx="64.8" cy="47.2" r="3.7" fill="#1b1b22"/>
+<circle cx="38.2" cy="45.4" r="1.45" fill="#fff"/><circle cx="66.2" cy="45.4" r="1.45" fill="#fff"/>
+<circle cx="35.4" cy="48.8" r=".7" fill="#fff"/><circle cx="63.4" cy="48.8" r=".7" fill="#fff"/>
+<ellipse cx="25.5" cy="60" rx="5.6" ry="3.2" fill="#f7b2bd"/><ellipse cx="74.5" cy="60" rx="5.6" ry="3.2" fill="#f7b2bd"/>
+<g fill="none" stroke="#7a4b22" stroke-width="2.6" stroke-linecap="round">
+<circle cx="35" cy="46.5" r="11.6"/><circle cx="65" cy="46.5" r="11.6"/>
+<path d="M46.2 44.2 Q50 41.4 53.8 44.2"/><path d="M23.5 44.5 L14.5 41.5"/><path d="M76.5 44.5 L85.5 41.5"/></g>
+<g fill="none" stroke="#fff" stroke-width="1.5" stroke-linecap="round">
+<path d="M27.4 41.2 A9 9 0 0 1 32.6 36.6"/><path d="M57.4 41.2 A9 9 0 0 1 62.6 36.6"/></g>
+<ellipse cx="50" cy="58.2" rx="5.2" ry="3.7" fill="url(#pbcd)"/>
+<ellipse cx="48.4" cy="57.1" rx="1.7" ry=".9" fill="#8a8a96"/>
+<path d="M50 61.8 V63.6 M44.6 63.4 Q47.3 66.8 50 63.9 Q52.7 66.8 55.4 63.4" fill="none" stroke="#16161b"
+ stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M50 77 L37.5 70.5 Q35.5 77 37.5 83.5 Z" fill="url(#pbcb)" stroke="#8e1d22" stroke-width="1" stroke-linejoin="round"/>
+<path d="M50 77 L62.5 70.5 Q64.5 77 62.5 83.5 Z" fill="url(#pbcb)" stroke="#8e1d22" stroke-width="1" stroke-linejoin="round"/>
+<rect x="46.4" y="73.4" width="7.2" height="7.2" rx="2.2" fill="#8e1d22"/>
 </g></svg><div><h1>Sudoku hints</h1><div class="sub">Pick your book and puzzle number</div></div></header>
 <form class="pick" onsubmit="event.preventDefault();var b=document.getElementById('b').value,n=parseInt(document.getElementById('n').value,10);if(n>0&&n<=(b==='k'?114:150))location.href='./'+b+n+'/';">
-<select id="b"><option value="k">Sudoku Adventures with Ollie the Owl</option><option value="a">The Sudoku Masterclass</option></select>
+<select id="b"><option value="k">My Sudoku Mission: Learn Sudoku with Prof. Bamboo (Vol. 1)</option><option value="a">My Sudoku Mission: The Sudoku Masterclass (Vol. 2)</option></select>
 <input id="n" type="number" min="1" placeholder="Puzzle number" required>
 <button>Open hints</button></form>
-<div class="panel">Tip: scan the QR code on a puzzle page to come straight here.</div></main></body></html>
+<div class="panel">Tip: scan the QR code on a puzzle page to come straight here.</div>
+<p class="privacy" style="font-size:13px;color:#666;margin-top:18px">Privacy: these hint pages ask for no personal information and use no cookies, ads or tracking. Your progress is saved only on your own device. The site is hosted by GitHub, which logs visitors' IP addresses for security.</p></main></body></html>

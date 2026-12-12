@@ -12,7 +12,7 @@
   const KIDS = P.book === "k";
 
   const T = KIDS ? {
-    intro: "Hi! I'm Ollie. Copy the numbers you've already written into this grid (tap a cell, then a number). Then press <b>Give me a hint</b> and I'll help with your next step!",
+    intro: "Hi! I'm Prof. Bamboo. Copy the numbers you've already written into this grid (tap a cell, then a number). Then press <b>Give me a hint</b> and I'll help with your next step!",
     hint: "Give me a hint", more: "More help, please", check: "Check my numbers", clear: "Start again",
     reveal: "Show this cell's answer", put: "Write it in for me",
     lvl: ["Hint 1: where to look", "Hint 2: which trick", "Hint 3: the answer"],
